@@ -1,0 +1,2 @@
+- [pnpm manifest rewrites](pnpm-manifest-rewrites.md) — Review workspace YAML after package installs; preserve release-age safeguards and catalog ranges.
+- [OpenAI provider setup](openai-provider-setup.md) — If managed provider setup is unavailable, use a secure server-side OpenAI-compatible configuration and verify it live.
