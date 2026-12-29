@@ -67,7 +67,7 @@ export function getAssistantProviderConfig():
 
     return {
       provider: "openai-compatible",
-      apiBaseUrl: apiBaseUrl.replace(/\\/+$/, ""),
+      apiBaseUrl: apiBaseUrl.replace(/\/+$/, ""),
       apiKey,
       model,
     };
