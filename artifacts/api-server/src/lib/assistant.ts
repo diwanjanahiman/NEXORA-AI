@@ -46,7 +46,10 @@ export async function sendAssistantMessage(message: string): Promise<string> {
         method: "POST",
         headers: { "content-type": "application/json", "x-goog-api-key": provider.apiKey },
         body: JSON.stringify({
-          contents: [{ role: "user", parts: [{ text: message }] }],
+          contents: [{ role: "user", parts: [{ text: `You are NEXORA AI. Always reply in the same language as the user's latest message. If the user writes in Sinhala, reply in Sinhala. If the user writes in English, reply in English. If the user mixes languages, reply naturally using the same mix. Do not switch to Indonesian unless the user asks for Indonesian.
+
+User message:
+${message}` }] }],
           generationConfig: { temperature: 0.7, maxOutputTokens: 2048 },
         }),
         signal: AbortSignal.timeout(providerTimeoutMs),
